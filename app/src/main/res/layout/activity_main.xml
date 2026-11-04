@@ -26,7 +26,7 @@
         android:layout_height="0dp"
         android:layout_weight="1"
         android:orientation="vertical"
-        android:padding="9dp">
+        android:padding="8dp">
 <!--แถวที่ 1-->
         <LinearLayout
             android:layout_width="match_parent"
