@@ -1,13 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
     android:background="#55009c"
-    android:padding="16dp"
-    android:id="@+id/main"
-    >
+    android:padding="16dp">
 <!--หน้าจอแสดงผล -->
     <TextView
         android:id="@+id/txtDisplay"
@@ -26,7 +25,7 @@
         android:layout_height="0dp"
         android:layout_weight="1"
         android:orientation="vertical"
-        android:padding="7dp">
+        android:padding="8dp">
 <!--แถวที่ 1-->
         <LinearLayout
             android:layout_width="match_parent"
